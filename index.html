@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotkey Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="purple-theme">
+
+    <div id="settings-button">⚙</div>
+
+    <div id="settings-panel" class="hidden">
+        <h2>Settings</h2>
+
+        <label class="setting-label">
+            <input type="checkbox" id="toggleBigHint" checked>
+            Show Big Hint
+        </label>
+
+        <label class="setting-label">
+            <input type="checkbox" id="toggleSound" checked>
+            Sound Effects
+        </label>
+
+        <label class="setting-label">
+            Hotbar Slots:
+            <select id="slotCount">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9" selected>9</option>
+            </select>
+        </label>
+
+        <h3>Keybinds</h3>
+        <div id="keybinds"></div>
+
+        <button id="reset">Reset to Default</button>
+    </div>
+
+    <h1>Hotkey Swap Trainer</h1>
+
+    <div id="status"></div>
+
+    <div id="bigHint">PRESS: ?</div>
+
+    <div id="stageFlash" class="hiddenFlash"></div>
+
+    <div id="hotbar"></div>
+
+    <button id="start">Start</button>
+    <button id="pause">Pause</button>
+
+    <div id="info">
+        <button id="resetGame">Reset</button>
+        <div id="score">Score: 0</div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
